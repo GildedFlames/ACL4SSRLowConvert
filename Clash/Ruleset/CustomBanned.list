@@ -137,3 +137,12 @@ DOMAIN-SUFFIX,sdk-log-upload.mihoyo.com
 DOMAIN-SUFFIX,log-upload.mihoyo.com
 DOMAIN-SUFFIX,uspider.yuanshen.com
 DOMAIN-SUFFIX,h5log-api-dualstack.mihoyo.com
+
+# 屏蔽 gvt2/gvt3 遥测
+DOMAIN-SUFFIX,beacons.gvt2.com
+DOMAIN-SUFFIX,beacons2.gvt2.com
+DOMAIN-SUFFIX,beacons3.gvt2.com
+DOMAIN-SUFFIX,beacons4.gvt2.com
+DOMAIN-SUFFIX,beacons5.gvt2.com
+DOMAIN-SUFFIX,beacons.gcp.gvt2.com
+DOMAIN-SUFFIX,beacons5.gvt3.com
